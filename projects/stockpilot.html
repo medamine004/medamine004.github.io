@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StockPilot · Case study · Med Amine Labaoui</title>
+<meta name="description" content="Offline-first inventory for a warehouse and shops, with sync that cannot oversell">
+<meta property="og:title" content="StockPilot · Case study · Med Amine Labaoui">
+<meta property="og:description" content="Offline-first inventory for a warehouse and shops, with sync that cannot oversell">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="main" id="nav" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+</div></header>
+<main id="main" class="cs"><div class="wrap">
+  <div class="cs-hero">
+    <a class="back" href="../index.html#work">← All projects</a>
+    <span class="status s-live">Live demo with fictional data · not used by a real business</span>
+    <h1>StockPilot</h1>
+    <p class="lead">Offline-first inventory for a warehouse and shops, with sync that cannot oversell</p>
+    <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">Service worker</span><span class="tag">Playwright</span></div>
+    <p class="cs-links"><a class="btn primary" href="https://medamine004.github.io/stockpilot/">Open the live demo</a> <a class="btn" href="https://github.com/medamine004/stockpilot">Source on GitHub</a></p>
+  </div>
+  <dl class="meta">
+    <div><dt>Status</dt><dd>Live demo with fictional data · not used by a real business</dd></div>
+    <div><dt>Role</dt><dd>Solo · built with AI coding agents</dd></div>
+    <div><dt>Code</dt><dd><a href="https://github.com/medamine004/stockpilot">github.com/medamine004/stockpilot</a> · Public repository (MIT licence).</dd></div>
+  </dl>
+  <h2>The problem</h2><p>Shops lose their connection, and two tills selling the same last units offline leave the stock figures wrong once they reconnect.</p>
+  <h2>The solution</h2><p>Every device keeps a full copy of the data and queues its changes while offline. When it reconnects, the server re-checks each change: enough stock, no newer edit, correct order status. Refused changes are shown with the reason and every device ends with the server's figures. Reorder suggestions come from a statistical forecast that shows its working.</p>
+  <h2>Architecture</h2><pre class="arch">Each device: React UI ─► replica (local copy + outbox)
+        │ push queued operations / pull changes since cursor
+        ▼
+Node HTTP API (auth, roles) ─► SyncEngine (one transaction per operation,
+                               idempotent, stock never below zero) ─► SQLite</pre>
+  <h2>Main features</h2><ul><li>Works offline; changes marked &quot;Not synced&quot; until the server accepts them</li><li>Stock per warehouse and shop; transfers that are never half-applied</li><li>Suppliers and purchase orders, received into stock at the delivery location</li><li>Barcode lookup with the camera or a scanner; reorder suggestions per supplier</li><li>Forecast by exponential smoothing that leaves out stock-out days (statistics, not AI)</li></ul>
+  <h2>Evidence and current status</h2>
+  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>67 Vitest tests, including four devices against the real server overselling at once, lost answers and replayed requests; 10 Playwright tests</td></tr><tr><th scope="row">Accessibility</th><td>axe-core WCAG 2.1 AA check of every page in light and dark</td></tr><tr><th scope="row">Not done</th><td>No accounting or point-of-sale link; purchase orders received in full only; not tested with very large catalogues</td></tr></tbody></table>
+  <h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/sp-sync-lab.png" alt="Sync lab: a sale refused after two devices sold offline" loading="lazy"><figcaption>Sync lab: a sale refused after two devices sold offline</figcaption></figure><figure><img src="../assets/img/sp-product-forecast.png" alt="Forecast explained on a product page" loading="lazy"><figcaption>Forecast explained on a product page</figcaption></figure><figure><img src="../assets/img/sp-reorder.png" alt="Reorder plan" loading="lazy"><figcaption>Reorder plan</figcaption></figure></div>
+       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
+  <h2>My contribution</h2><div class="callout">Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</div>
+  <h2>What comes next</h2><ul><li>Partial deliveries and supplier returns</li><li>A point-of-sale integration</li></ul>
+  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20StockPilot">Ask me about this project</a></p>
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 Med Amine Labaoui · Tunisia</span>
+  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+</div></footer>
+<script src="../assets/main.js" defer></script>
+</body></html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClinicFlow · Case study · Med Amine Labaoui</title>
+<meta name="description" content="Clinic management: online booking, staff schedule, private clinical notes, billing and an audit log">
+<meta property="og:title" content="ClinicFlow · Case study · Med Amine Labaoui">
+<meta property="og:description" content="Clinic management: online booking, staff schedule, private clinical notes, billing and an audit log">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="main" id="nav" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+</div></header>
+<main id="main" class="cs"><div class="wrap">
+  <div class="cs-hero">
+    <a class="back" href="../index.html#work">← All projects</a>
+    <span class="status s-live">Live demo with fictional data · not used by a real clinic</span>
+    <h1>ClinicFlow</h1>
+    <p class="lead">Clinic management: online booking, staff schedule, private clinical notes, billing and an audit log</p>
+    <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">zod</span><span class="tag">Playwright</span></div>
+    <p class="cs-links"><a class="btn primary" href="https://medamine004.github.io/clinicflow/">Open the live demo</a> <a class="btn" href="https://github.com/medamine004/clinicflow">Source on GitHub</a></p>
+  </div>
+  <dl class="meta">
+    <div><dt>Status</dt><dd>Live demo with fictional data · not used by a real clinic</dd></div>
+    <div><dt>Role</dt><dd>Solo · built with AI coding agents</dd></div>
+    <div><dt>Code</dt><dd><a href="https://github.com/medamine004/clinicflow">github.com/medamine004/clinicflow</a> · Public repository (MIT licence).</dd></div>
+  </dl>
+  <h2>The problem</h2><p>Small practices take bookings by phone, double-book practitioners, lose track of unpaid visits and cannot show who opened a patient's record.</p>
+  <h2>The solution</h2><p>Patients book a free time online and can cancel with a code. Staff get a day planner per practitioner, patient records, invoices numbered without gaps, reminders and reports. Clinical notes are only ever returned to practitioners, and every change or record opening is written to an append-only audit log.</p>
+  <h2>Architecture</h2><pre class="arch">React app ─┬─ demo: the same ClinicService in the browser
+           └─ REST API (node:http) ─► ClinicService (roles, validation, audit)
+                                       └─ SQLite with versioned migrations</pre>
+  <h2>Main features</h2><ul><li>Online booking that respects working hours, notice period and existing bookings</li><li>Schedule per practitioner; completed and no-show recorded once a visit has started</li><li>Clinical notes visible to practitioners only, enforced by the server</li><li>Invoices from completed visits, one per visit, enforced by a unique database index</li><li>Reports with table views; administrator, reception and practitioner roles</li></ul>
+  <h2>Evidence and current status</h2>
+  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>87 Vitest tests, including 8 simultaneous requests for one slot where exactly one succeeds; 13 Playwright tests on desktop and phone</td></tr><tr><th scope="row">Accessibility</th><td>axe-core WCAG 2.1 AA check of every staff page in light and dark</td></tr><tr><th scope="row">Not done</th><td>No SMS or e-mail provider (reminders are marked not sent); no online payments; not certified for health-data rules</td></tr></tbody></table>
+  <h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/cf-schedule.png" alt="Day schedule per practitioner" loading="lazy"><figcaption>Day schedule per practitioner</figcaption></figure><figure><img src="../assets/img/cf-patient-record.png" alt="Patient record" loading="lazy"><figcaption>Patient record</figcaption></figure><figure><img src="../assets/img/cf-billing.png" alt="Invoices" loading="lazy"><figcaption>Invoices</figcaption></figure></div>
+       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
+  <h2>My contribution</h2><div class="callout">Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</div>
+  <h2>What comes next</h2><ul><li>Connect an SMS provider for reminders</li><li>Hosting with encryption, backups and a compliance review</li></ul>
+  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20ClinicFlow">Ask me about this project</a></p>
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 Med Amine Labaoui · Tunisia</span>
+  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+</div></footer>
+<script src="../assets/main.js" defer></script>
+</body></html>
