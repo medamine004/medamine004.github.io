@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,59 +14,47 @@
 <meta property="og:image" content="https://medamine004.github.io/assets/img/loyalty-home.png">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0b45b8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
-<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?mxzalx5p">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
-  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav class="main" id="nav" aria-label="Main">
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#skills">Skills</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 32V15a12 12 0 0 1 24 0v17z"/><g><circle cx="16" cy="9" r="1.8"/><circle cx="10.4" cy="12" r="1.8"/><circle cx="21.6" cy="12" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="23" cy="18.5" r="1.8"/><circle cx="9" cy="25" r="1.8"/><circle cx="23" cy="25" r="1.8"/></g></svg>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <nav class="main" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#method">Method</a><a href="../hire.html">Hire me</a></nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg></button>
 </div></header>
-<main id="main" class="cs"><div class="wrap">
-  <div class="cs-hero">
-    <a class="back" href="../index.html#work">← All projects</a>
-    <span class="status s-dev">In development · tested on emulators and staging, not launched</span>
-    <h1>Loyalty Club</h1>
-    <p class="lead">Multi-tenant loyalty and customer-engagement platform for cafés and local businesses</p>
-    <div class="tags"><span class="tag">Flutter</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Firebase</span><span class="tag">Cloud Functions</span><span class="tag">Firestore</span><span class="tag">Cloudflare Workers</span><span class="tag">Playwright</span></div>
-    
-  </div>
-  <dl class="meta">
-    <div><dt>Status</dt><dd>In development · tested on emulators and staging, not launched</dd></div>
-    <div><dt>Role</dt><dd>Solo · built with AI coding agents</dd></div>
-    <div><dt>Code</dt><dd>Private repository (business code). Available for review on request.</dd></div>
-  </dl>
-  <h2>The problem</h2><p>Small cafés and shops in Tunisia rely on paper stamp cards or nothing at all. They have no simple way to reward regular customers, see who comes back, or send them an offer, and customers do not want one app per shop.</p>
-  <h2>The solution</h2><p>One customer app (Flutter and an installable web app) holds a card for every business the customer joins by scanning a QR code at the counter. Each business gets its own dashboard for staff, rewards, campaigns and statistics. One backend serves every business with strict tenant isolation.</p>
-  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">Customer app (Flutter, Android)  ─┐
+<main id="main" class="cs">
+<section class="phead"><div class="wrap"><h1>Loyalty Club</h1><p class="lead">Multi-tenant loyalty and customer-engagement platform for cafés and local businesses.</p><p class="status s-dev">In development · tested on emulators and staging, not launched</p>
+</div></section>
+<div class="wrap">
+  
+  <div class="pair"><section><h2>The problem</h2><p>Small cafés and shops in Tunisia rely on paper stamp cards or nothing at all. They have no simple way to reward regular customers, see who comes back, or send them an offer, and customers do not want one app per shop.</p></section><section><h2>The solution</h2><p>One customer app (Flutter and an installable web app) holds a card for every business the customer joins by scanning a QR code at the counter. Each business gets its own dashboard for staff, rewards, campaigns and statistics. One backend serves every business with strict tenant isolation.</p></section></div>
+  <section><h2>Main features</h2><ul class="ticks"><li>Join a business by scanning its QR code; one wallet for every loyalty card</li><li>Points, rewards and redemptions processed server-side with idempotency and anti-fraud checks</li><li>Business dashboard for owners, staff and a platform super-admin</li><li>Push notifications and in-app inbox in the customer's language</li><li>Arabic (right-to-left), French and English throughout</li><li>Subscription states per business: active, grace, expired, suspended, reactivated</li><li>Optional AI writing help for offers, off by default and never sending customer data</li></ul></section>
+  <section><h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/loyalty-home.webp" alt="Customer home (English)" width="390" height="844" loading="lazy"><figcaption>Customer home (English)</figcaption></figure><figure><img src="../assets/img/loyalty-home-ar.webp" alt="Customer home (Arabic, right-to-left)" width="390" height="844" loading="lazy"><figcaption>Customer home (Arabic, right-to-left)</figcaption></figure><figure><img src="../assets/img/loyalty-card.webp" alt="Loyalty card" width="390" height="1080" loading="lazy"><figcaption>Loyalty card</figcaption></figure><figure><img src="../assets/img/loyalty-wallet.webp" alt="Rewards wallet" width="390" height="844" loading="lazy"><figcaption>Rewards wallet</figcaption></figure></div><p class="cap">From the running product, with demo data.</p></section>
+  <section><h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram, scrolls sideways on small screens">Customer app (Flutter, Android)  ─┐
 Customer web app (PWA, TypeScript) ├─► Callable API ─► Firebase Cloud Functions (TypeScript)
 Business dashboard (React + TS)   ─┘        │            or a Cloudflare Worker (same code)
 QR landing page (Vite)                       ▼
-                              Firestore (default-deny rules) · Auth · FCM push · Hosting</pre>
-  <h2>Main features</h2><ul><li>Join a business by scanning its QR code; one wallet for every loyalty card</li><li>Points, rewards and redemptions processed server-side with idempotency and anti-fraud checks</li><li>Business dashboard for owners, staff and a platform super-admin</li><li>Push notifications and in-app inbox in the customer's language</li><li>Arabic (right-to-left), French and English throughout</li><li>Subscription states per business: active, grace, expired, suspended, reactivated</li><li>Optional AI writing help for offers, off by default and never sending customer data</li></ul>
-  <h2>Evidence and current status</h2>
-  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>734 tests across backend, dashboard, web app, landing page, browser journeys and Flutter (project report W8, 16 Dec 2026)</td></tr><tr><th scope="row">Environment</th><td>Firebase emulators and a staging project; acceptance run on staging recorded in the repository</td></tr><tr><th scope="row">Not yet done</th><td>Store release, production launch and testing on a wide range of real phones</td></tr></tbody></table>
-  <h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/loyalty-home.png" alt="Customer home (English)" loading="lazy"><figcaption>Customer home (English)</figcaption></figure><figure><img src="../assets/img/loyalty-home-ar.png" alt="Customer home (Arabic, right-to-left)" loading="lazy"><figcaption>Customer home (Arabic, right-to-left)</figcaption></figure><figure><img src="../assets/img/loyalty-card.png" alt="Loyalty card" loading="lazy"><figcaption>Loyalty card</figcaption></figure><figure><img src="../assets/img/loyalty-wallet.png" alt="Rewards wallet" loading="lazy"><figcaption>Rewards wallet</figcaption></figure></div>
-       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
-  <h2>My contribution</h2><div class="callout">Product owner and lead developer. I defined the product and its specification, made the architecture and scope decisions, and directed an AI coding assistant (Claude Code) that generated most of the code. I reviewed each phase, decided what to fix and approved every release step.</div>
-  <h2>What comes next</h2><ul><li>Real-device testing on more Android and iPhone models</li><li>Production deployment and the first pilot businesses</li><li>Store listings for the Android app</li></ul>
-  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20Loyalty%20Club">Ask me about this project</a></p>
-</div></main>
-
+                              Firestore (default-deny rules) · Auth · FCM push · Hosting</pre></section>
+  
+  <section><h2>Evidence and status</h2><table class="t "><tbody><tr><th scope="row">Automated tests</th><td>734 tests across backend, dashboard, web app, landing page, browser journeys and Flutter (project report W8, 16 Dec 2026)</td></tr><tr><th scope="row">Environment</th><td>Firebase emulators and a staging project; acceptance run on staging recorded in the repository</td></tr><tr class="not"><th scope="row">Not yet done</th><td>Store release, production launch and testing on a wide range of real phones</td></tr><tr><th scope="row">Code</th><td>Private repository (business code). Available for review on request.</td></tr></tbody></table></section>
+  <div class="pair"><section><h2>My part</h2><p>Product owner and lead developer. I defined the product and its specification, made the architecture and scope decisions, and directed an AI coding assistant (Claude Code) that generated most of the code. I reviewed each phase, decided what to fix and approved every release step.</p><ul class="tags" aria-label="Technologies"><li>Flutter</li><li>React</li><li>TypeScript</li><li>Firebase</li><li>Cloud Functions</li><li>Firestore</li><li>Cloudflare Workers</li><li>Playwright</li></ul></section><section><h2>What comes next</h2><ul><li>Real-device testing on more Android and iPhone models</li><li>Production deployment and the first pilot businesses</li><li>Store listings for the Android app</li></ul></section></div>
+  <p class="nextp">Next project: <a href="ai-receptionist-platform.html">AI Receptionist Platform</a></p>
+</div>
+<section class="band"><div class="wrap"><div><h2>Need something like this?</h2><p>Write a few lines about it. I reply with questions first.</p></div><p class="row"><a class="btn sun" href="../hire.html#brief">Write a project brief</a><a class="btn line" href="mailto:aminelapa2021@gmail.com">Email me</a></p></div></section>
+</main>
 <footer><div class="wrap">
-  <span>© 2026 Med Amine Labaoui · Tunisia</span>
-  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+  <p><b>Med Amine Labaoui</b><br>Full-stack developer, Tunisia</p>
+  <p><a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a><br><a href="https://github.com/medamine004">github.com/medamine004</a></p>
+  <p><a href="../services.html">Services</a><br><a href="../hire.html">Hire me</a><br><a href="../assets/Med-Amine-Labaoui-CV.pdf" download>CV (PDF)</a></p>
+  <p class="small">This site was built with an AI coding assistant under my direction. Demo data in every product is fictional.</p>
 </div></footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?mxzalx5p" defer></script>
 </body></html>

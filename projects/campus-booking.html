@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,58 +14,46 @@
 <meta property="og:image" content="https://medamine004.github.io/assets/img/cb-03_student_home.png">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0b45b8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
-<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?mxzalx5p">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
-  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav class="main" id="nav" aria-label="Main">
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#skills">Skills</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 32V15a12 12 0 0 1 24 0v17z"/><g><circle cx="16" cy="9" r="1.8"/><circle cx="10.4" cy="12" r="1.8"/><circle cx="21.6" cy="12" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="23" cy="18.5" r="1.8"/><circle cx="9" cy="25" r="1.8"/><circle cx="23" cy="25" r="1.8"/></g></svg>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <nav class="main" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#method">Method</a><a href="../hire.html">Hire me</a></nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg></button>
 </div></header>
-<main id="main" class="cs"><div class="wrap">
-  <div class="cs-hero">
-    <a class="back" href="../index.html#work">← All projects</a>
-    <span class="status s-done">Works on emulators · production Firebase not configured yet</span>
-    <h1>Campus Booking</h1>
-    <p class="lead">Room, lab and sports-field booking for a university campus, with an AI booking assistant</p>
-    <div class="tags"><span class="tag">Flutter</span><span class="tag">Firebase Auth</span><span class="tag">Firestore</span><span class="tag">Firebase AI Logic</span><span class="tag">App Check</span></div>
-    
-  </div>
-  <dl class="meta">
-    <div><dt>Status</dt><dd>Works on emulators · production Firebase not configured yet</dd></div>
-    <div><dt>Role</dt><dd>University mini-project (ISAE Gafsa)</dd></div>
-    <div><dt>Code</dt><dd>Repository in a university organisation (private).</dd></div>
-  </dl>
-  <h2>The problem</h2><p>Students book rooms, labs and sports fields informally, which leads to double bookings, no-shows and no visibility for the staff who manage them.</p>
-  <h2>The solution</h2><p>A Flutter app where students book one or two consecutive slots inside a Firestore transaction, with a weekly quota, cancellation rules and QR check-in within 15 minutes. Unconfirmed bookings are released. Staff get a dashboard of today's bookings and occupancy. An AI assistant turns a sentence such as &quot;a room for 20 people tomorrow afternoon&quot; into up to three valid proposals.</p>
-  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">Flutter app (students + staff roles)
+<main id="main" class="cs">
+<section class="phead"><div class="wrap"><h1>Campus Booking</h1><p class="lead">Room, lab and sports-field booking for a university campus, with an AI booking assistant.</p><p class="status s-done">Works on emulators · production Firebase not configured yet</p>
+</div></section>
+<div class="wrap">
+  
+  <div class="pair"><section><h2>The problem</h2><p>Students book rooms, labs and sports fields informally, which leads to double bookings, no-shows and no visibility for the staff who manage them.</p></section><section><h2>The solution</h2><p>A Flutter app where students book one or two consecutive slots inside a Firestore transaction, with a weekly quota, cancellation rules and QR check-in within 15 minutes. Unconfirmed bookings are released. Staff get a dashboard of today's bookings and occupancy. An AI assistant turns a sentence such as &quot;a room for 20 people tomorrow afternoon&quot; into up to three valid proposals.</p></section></div>
+  <section><h2>Main features</h2><ul class="ticks"><li>Book one or two slots; a taken slot is refused even under simultaneous requests</li><li>Weekly 4-hour quota that a modified client cannot bypass</li><li>QR check-in window; automatic release of no-shows</li><li>AI booking assistant with validation and at most three proposals</li><li>Staff dashboard with today's bookings and occupancy</li></ul></section>
+  <section><h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/cb-03_student_home.webp" alt="Student home" width="720" height="1600" loading="lazy"><figcaption>Student home</figcaption></figure><figure><img src="../assets/img/cb-07_calendar.webp" alt="Calendar" width="720" height="1600" loading="lazy"><figcaption>Calendar</figcaption></figure><figure><img src="../assets/img/cb-15_manual_search_3_slots.webp" alt="Search results" width="720" height="1600" loading="lazy"><figcaption>Search results</figcaption></figure><figure><img src="../assets/img/cb-19_responsable_dashboard.webp" alt="Staff dashboard" width="720" height="1600" loading="lazy"><figcaption>Staff dashboard</figcaption></figure></div><p class="cap">From the running product, with demo data.</p></section>
+  <section><h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram, scrolls sideways on small screens">Flutter app (students + staff roles)
    ├─ Firebase Auth (role fixed to &quot;student&quot; at sign-up; staff role set by an admin)
    ├─ Firestore: resources, bookings, quotas (security rules + transactions)
-   └─ Firebase AI Logic + App Check: AI suggestions validated against real availability</pre>
-  <h2>Main features</h2><ul><li>Book one or two slots; a taken slot is refused even under simultaneous requests</li><li>Weekly 4-hour quota that a modified client cannot bypass</li><li>QR check-in window; automatic release of no-shows</li><li>AI booking assistant with validation and at most three proposals</li><li>Staff dashboard with today's bookings and occupancy</li></ul>
-  <h2>Evidence and current status</h2>
-  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>45 Flutter unit and widget tests, 27 Firestore security-rule and transaction tests, 8 on-device integration tests (Android emulator)</td></tr><tr><th scope="row">Not yet done</th><td>Production Firebase configuration: the deployed rules are outdated and AI Logic and App Check are disabled, as the test report states</td></tr></tbody></table>
-  <h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/cb-03_student_home.png" alt="Student home" loading="lazy"><figcaption>Student home</figcaption></figure><figure><img src="../assets/img/cb-07_calendar.png" alt="Calendar" loading="lazy"><figcaption>Calendar</figcaption></figure><figure><img src="../assets/img/cb-15_manual_search_3_slots.png" alt="Search results" loading="lazy"><figcaption>Search results</figcaption></figure><figure><img src="../assets/img/cb-19_responsable_dashboard.png" alt="Staff dashboard" loading="lazy"><figcaption>Staff dashboard</figcaption></figure></div>
-       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
-  <h2>My contribution</h2><div class="callout">Built with AI-assisted development: I started from the course brief and existing code, directed the audit and the implementation, and approved the results. The documented tests were run on an Android emulator and a real phone.</div>
-  <h2>What comes next</h2><ul><li>Deploy the current security rules and enable App Check</li><li>Turn on AI Logic in the production project</li></ul>
-  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20Campus%20Booking">Ask me about this project</a></p>
-</div></main>
-
+   └─ Firebase AI Logic + App Check: AI suggestions validated against real availability</pre></section>
+  
+  <section><h2>Evidence and status</h2><table class="t "><tbody><tr><th scope="row">Automated tests</th><td>45 Flutter unit and widget tests, 27 Firestore security-rule and transaction tests, 8 on-device integration tests (Android emulator)</td></tr><tr class="not"><th scope="row">Not yet done</th><td>Production Firebase configuration: the deployed rules are outdated and AI Logic and App Check are disabled, as the test report states</td></tr><tr><th scope="row">Code</th><td>Repository in a university organisation (private).</td></tr></tbody></table></section>
+  <div class="pair"><section><h2>My part</h2><p><b>University mini-project (ISAE Gafsa).</b></p><p>Built with AI-assisted development: I started from the course brief and existing code, directed the audit and the implementation, and approved the results. The documented tests were run on an Android emulator and a real phone.</p><ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Firebase Auth</li><li>Firestore</li><li>Firebase AI Logic</li><li>App Check</li></ul></section><section><h2>What comes next</h2><ul><li>Deploy the current security rules and enable App Check</li><li>Turn on AI Logic in the production project</li></ul></section></div>
+  <p class="nextp">Next project: <a href="digital-menus.html">Digital Menus for Cafés and Restaurants</a></p>
+</div>
+<section class="band"><div class="wrap"><div><h2>Need something like this?</h2><p>Write a few lines about it. I reply with questions first.</p></div><p class="row"><a class="btn sun" href="../hire.html#brief">Write a project brief</a><a class="btn line" href="mailto:aminelapa2021@gmail.com">Email me</a></p></div></section>
+</main>
 <footer><div class="wrap">
-  <span>© 2026 Med Amine Labaoui · Tunisia</span>
-  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+  <p><b>Med Amine Labaoui</b><br>Full-stack developer, Tunisia</p>
+  <p><a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a><br><a href="https://github.com/medamine004">github.com/medamine004</a></p>
+  <p><a href="../services.html">Services</a><br><a href="../hire.html">Hire me</a><br><a href="../assets/Med-Amine-Labaoui-CV.pdf" download>CV (PDF)</a></p>
+  <p class="small">This site was built with an AI coding assistant under my direction. Demo data in every product is fictional.</p>
 </div></footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?mxzalx5p" defer></script>
 </body></html>

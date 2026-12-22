@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,61 +14,44 @@
 <meta property="og:image" content="https://medamine004.github.io/assets/img/pai-dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0b45b8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
-<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?mxzalx5p">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
-  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav class="main" id="nav" aria-label="Main">
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#skills">Skills</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 32V15a12 12 0 0 1 24 0v17z"/><g><circle cx="16" cy="9" r="1.8"/><circle cx="10.4" cy="12" r="1.8"/><circle cx="21.6" cy="12" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="23" cy="18.5" r="1.8"/><circle cx="9" cy="25" r="1.8"/><circle cx="23" cy="25" r="1.8"/></g></svg>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <nav class="main" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#method">Method</a><a href="../hire.html">Hire me</a></nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg></button>
 </div></header>
-<main id="main" class="cs"><div class="wrap">
-  <div class="cs-hero">
-    <a class="back" href="../index.html#work">← All projects</a>
-    <span class="status s-live">Live demo with fictional data · not used by a real company</span>
-    <h1>Pipeline AI</h1>
-    <p class="lead">Multi-tenant sales CRM with forecasting, automation and AI features that run on the server</p>
-    <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">OpenAI API</span><span class="tag">Docker</span><span class="tag">Playwright</span></div>
-    <p class="cs-links"><a class="btn primary" href="https://medamine004.github.io/pipeline-ai/">Open the live demo</a> <a class="btn" href="https://github.com/medamine004/pipeline-ai">Source on GitHub</a></p>
-  </div>
-  <dl class="meta">
-    <div><dt>Status</dt><dd>Live demo with fictional data · not used by a real company</dd></div>
-    <div><dt>Role</dt><dd>Solo · built with AI coding agents</dd></div>
-    <div><dt>Code</dt><dd><a href="https://github.com/medamine004/pipeline-ai">github.com/medamine004/pipeline-ai</a> · Public repository (MIT licence).</dd></div>
-  </dl>
-  <h2>The problem</h2><p>Small B2B sales teams keep deals in spreadsheets, so nobody can say what will close this quarter, follow-ups are forgotten, and AI tools get pasted customer data with no record of what was sent or what it cost.</p>
-  <h2>The solution</h2><p>A CRM where companies, contacts, leads and deals live in one place, with custom pipelines, explainable lead scores, a quarterly forecast against quota, e-mail sequences and follow-up rules. AI (a deal coach, e-mail drafts and an assistant) is called only from the server, inside a monthly budget, and every call is metered. Each company's data is isolated from every other's.</p>
-  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">React app ─┬─ demo build: the same core running in the browser (local storage)
-           └─ server build: REST + bearer token
-                       │
-Node.js server ─► HTTP layer (limits, CORS, CSP) ─► shared core (src/core)
-                                                    ├─ SQLite (per-tenant records)
-                                                    ├─ OpenAI API (server only, metered)
-                                                    └─ SMTP (when configured)</pre>
-  <h2>Main features</h2><ul><li>Pipelines with custom stages, a drag-and-drop board, stage history and lost reasons</li><li>Quarter forecast by month in closed, commit, best case and pipeline against each rep's quota</li><li>Lead scoring with visible reasons, and lead conversion in one transaction</li><li>E-mail templates, multi-step sequences and follow-up rules that stop on reply or opt-out</li><li>AI deal coach, AI e-mail drafts and an assistant with read-only tools, inside a monthly budget</li><li>Administrator, manager and rep roles; audit log; CSV exports; light and dark themes</li><li>REST API documented with OpenAPI 3.1; Docker image</li></ul>
-  <h2>Evidence and current status</h2>
-  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>105 Vitest tests (business rules on two databases, HTTP server, OpenAI and SMTP clients against local fakes, UI), 91% line coverage; 11 Playwright tests on desktop and phone</td></tr><tr><th scope="row">Accessibility</th><td>No axe-core WCAG 2.1 AA violations on 23 screens in light and dark</td></tr><tr><th scope="row">CI</th><td>Lint, types, tests, dependency audit, OpenAPI drift check, browser tests and a Docker smoke test on every push</td></tr><tr><th scope="row">Not done</th><td>No real OpenAI call or real e-mail delivery yet (no key or mail account used); not load-tested; no production deployment</td></tr></tbody></table>
-  <h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/pai-pipeline.png" alt="Pipeline board" loading="lazy"><figcaption>Pipeline board</figcaption></figure><figure><img src="../assets/img/pai-deal.png" alt="Deal page: stage path, signals and AI coach" loading="lazy"><figcaption>Deal page: stage path, signals and AI coach</figcaption></figure><figure><img src="../assets/img/pai-reports.png" alt="Reports (dark theme)" loading="lazy"><figcaption>Reports (dark theme)</figcaption></figure><figure><img src="../assets/img/pai-ai-usage.png" alt="AI usage and cost" loading="lazy"><figcaption>AI usage and cost</figcaption></figure></div>
-       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
-  <h2>My contribution</h2><div class="callout">Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</div>
-  <h2>What comes next</h2><ul><li>Run it with a real OpenAI key and measure cost per feature</li><li>PostgreSQL store for larger teams</li><li>Inbound e-mail to log replies automatically</li></ul>
-  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20Pipeline%20AI">Ask me about this project</a></p>
-</div></main>
-
+<main id="main" class="cs">
+<section class="phead"><div class="wrap"><h1>Pipeline AI</h1><p class="lead">Multi-tenant sales CRM with forecasting, automation and AI features that run on the server.</p><p class="status s-live">Live demo with fictional data · not used by a real company</p>
+<p class="row"><a class="btn sun" href="https://medamine004.github.io/pipeline-ai/">Open the live demo</a><a class="btn line" href="https://github.com/medamine004/pipeline-ai">Code on GitHub</a></p></div></section>
+<div class="wrap">
+  <div class="lift"><div class="video"><video controls muted playsinline preload="none" poster="../assets/img/pai-dashboard.webp" aria-label="Pipeline AI walkthrough, 33 seconds, captions on screen, no sound"><source src="../assets/video/pipeline-ai.mp4" type="video/mp4"></video></div><p class="cap">33-second walkthrough recorded in the live demo. Captions are on screen; there is no sound.</p></div>
+  <div class="pair"><section><h2>The problem</h2><p>Small B2B sales teams keep deals in spreadsheets, so nobody can say what will close this quarter, follow-ups are forgotten, and AI tools get pasted customer data with no record of what was sent or what it cost.</p></section><section><h2>The solution</h2><p>A CRM where companies, contacts, leads and deals live in one place, with custom pipelines, explainable lead scores, a quarterly forecast against quota, e-mail sequences and follow-up rules. AI (a deal coach, e-mail drafts and an assistant) is called only from the server, inside a monthly budget, and every call is metered. Each company's data is isolated from every other's.</p></section></div>
+  <section><h2>Main features</h2><ul class="ticks"><li>Pipelines with custom stages, a drag-and-drop board, stage history and lost reasons</li><li>Quarter forecast by month in closed, commit, best case and pipeline against each rep's quota</li><li>Lead scoring with visible reasons, and lead conversion in one transaction</li><li>E-mail templates, multi-step sequences and follow-up rules that stop on reply or opt-out</li><li>AI deal coach, AI e-mail drafts and an assistant with read-only tools, inside a monthly budget</li><li>Administrator, manager and rep roles; audit log; CSV exports; light and dark themes</li><li>REST API documented with OpenAPI 3.1; Docker image</li></ul></section>
+  <section><h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/pai-pipeline.webp" alt="Pipeline board" width="1440" height="900" loading="lazy"><figcaption>Pipeline board</figcaption></figure><figure><img src="../assets/img/pai-deal.webp" alt="Deal page: stage path, signals and AI coach" width="1440" height="900" loading="lazy"><figcaption>Deal page: stage path, signals and AI coach</figcaption></figure><figure><img src="../assets/img/pai-reports.webp" alt="Reports (dark theme)" width="1440" height="900" loading="lazy"><figcaption>Reports (dark theme)</figcaption></figure><figure><img src="../assets/img/pai-ai-usage.webp" alt="AI usage and cost" width="1440" height="900" loading="lazy"><figcaption>AI usage and cost</figcaption></figure></div><p class="cap">From the running product, with demo data.</p></section>
+  <section><h2>Architecture</h2><div class="layers"><div class="layer"><h3>Browser</h3><div class="nodes"><div><b>React app</b><span>Hash router, own design system, SVG charts</span></div><div><b>Demo host</b><span>The same core with an in-memory store, for the public demo</span></div></div></div><p class="link">REST with a bearer token</p><div class="layer"><h3>Node.js server</h3><div class="nodes"><div><b>HTTP layer</b><span>Body limits, CORS allow-list, rate limits, CSP</span></div><div><b>Shared core</b><span>Services, permissions, schemas, route table</span></div><div><b>Scheduler</b><span>Sequences and follow-up rules, every minute</span></div></div></div><p class="link">Every call carries the tenant id</p><div class="layer"><h3>Data</h3><div class="nodes"><div><b>SQLite</b><span>Records keyed by tenant and id; schema versions</span></div></div></div><p class="link">Server only, when configured</p><div class="layer"><h3>Outside services</h3><div class="nodes"><div><b>OpenAI API</b><span>Budget checked before, usage recorded after</span></div><div><b>SMTP server</b><span>Without one, e-mails are marked Not sent</span></div></div></div></div></section>
+  <section><h2>Data model</h2><table class="t "><tbody><tr><th scope="row">Records</th><td>Companies, contacts, leads, deals, tasks and activities as JSON documents keyed by (tenant, id), with indexes on filtered fields</td></tr><tr><th scope="row">Versions</th><td>Each record carries a version; a stale edit gets 409 Conflict</td></tr><tr><th scope="row">Sessions</th><td>Tokens stored only as digests; passwords with salted scrypt</td></tr><tr><th scope="row">AI usage</th><td>User, feature, model, tokens, cost, latency and outcome of every call</td></tr></tbody></table></section>
+  <section><h2>API</h2><p>The OpenAPI 3.1 document is generated from the route table, and CI fails if the committed copy is out of date.</p><p><a href="https://github.com/medamine004/pipeline-ai/blob/main/docs/openapi.json">OpenAPI document</a></p></section>
+  <section><h2>Evidence and status</h2><table class="t "><tbody><tr><th scope="row">Automated tests</th><td>105 Vitest tests (business rules on two databases, HTTP server, OpenAI and SMTP clients against local fakes, UI), 91% line coverage; 11 Playwright tests on desktop and phone</td></tr><tr><th scope="row">Accessibility</th><td>No axe-core WCAG 2.1 AA violations on 23 screens in light and dark</td></tr><tr><th scope="row">CI</th><td>Lint, types, tests, dependency audit, OpenAPI drift check, browser tests and a Docker smoke test on every push</td></tr><tr class="not"><th scope="row">Not done</th><td>No real OpenAI call or real e-mail delivery yet (no key or mail account used); not load-tested; no production deployment</td></tr><tr><th scope="row">Code</th><td><a href="https://github.com/medamine004/pipeline-ai">github.com/medamine004/pipeline-ai</a>. Public repository (MIT licence).</td></tr></tbody></table></section>
+  <div class="pair"><section><h2>My part</h2><p>Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</p><ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Node.js</li><li>SQLite</li><li>OpenAI API</li><li>Docker</li><li>Playwright</li></ul></section><section><h2>What comes next</h2><ul><li>Run it with a real OpenAI key and measure cost per feature</li><li>PostgreSQL store for larger teams</li><li>Inbound e-mail to log replies automatically</li></ul></section></div>
+  <p class="nextp">Next project: <a href="clinicflow.html">ClinicFlow</a></p>
+</div>
+<section class="band"><div class="wrap"><div><h2>Need something like this?</h2><p>Write a few lines about it. I reply with questions first.</p></div><p class="row"><a class="btn sun" href="../hire.html#brief">Write a project brief</a><a class="btn line" href="mailto:aminelapa2021@gmail.com">Email me</a></p></div></section>
+</main>
 <footer><div class="wrap">
-  <span>© 2026 Med Amine Labaoui · Tunisia</span>
-  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+  <p><b>Med Amine Labaoui</b><br>Full-stack developer, Tunisia</p>
+  <p><a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a><br><a href="https://github.com/medamine004">github.com/medamine004</a></p>
+  <p><a href="../services.html">Services</a><br><a href="../hire.html">Hire me</a><br><a href="../assets/Med-Amine-Labaoui-CV.pdf" download>CV (PDF)</a></p>
+  <p class="small">This site was built with an AI coding assistant under my direction. Demo data in every product is fictional.</p>
 </div></footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?mxzalx5p" defer></script>
 </body></html>

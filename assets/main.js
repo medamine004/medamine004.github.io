@@ -1,29 +1,38 @@
-// Theme toggle, mobile menu and scroll reveal. No dependencies.
+// Theme, mobile menu, one video at a time, and the project brief. No dependencies, no tracking.
 (function () {
-  var root = document.documentElement;
-  var themeBtn = document.querySelector(".theme-btn");
-  if (themeBtn) themeBtn.addEventListener("click", function () {
-    var next = root.dataset.theme === "light" ? "dark" : "light";
-    root.dataset.theme = next;
+  var root = document.documentElement, $ = function (s) { return document.querySelector(s); };
+  $(".theme-btn").addEventListener("click", function () {
+    var next = root.dataset.theme === "dark" ? "light" : "dark"; root.dataset.theme = next;
     try { localStorage.setItem("theme", next); } catch (e) {}
   });
+  var btn = $(".menu-btn"), nav = $("#nav");
+  function menu(open) { nav.classList.toggle("open", open); btn.setAttribute("aria-expanded", String(open)); }
+  btn.addEventListener("click", function () { menu(!nav.classList.contains("open")); });
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) menu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && nav.classList.contains("open")) { menu(false); btn.focus(); } });
 
-  var menuBtn = document.querySelector(".menu-btn");
-  var nav = document.getElementById("nav");
-  if (menuBtn && nav) {
-    menuBtn.addEventListener("click", function () {
-      var open = nav.classList.toggle("open");
-      menuBtn.setAttribute("aria-expanded", String(open));
-    });
-    nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") { nav.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }
-    });
+  var videos = document.querySelectorAll("video");
+  videos.forEach(function (v) { v.addEventListener("play", function () { videos.forEach(function (o) { if (o !== v) o.pause(); }); }); });
+
+  // The brief is only prepared here. Nothing is sent: the visitor copies it into their own e-mail.
+  var form = $("#brief-form"); if (!form) return;
+  var status = $("#brief-status"), problem = $("#problem"), err = $("#problem-err"), result = $("#brief-result"), out = $("#brief-text");
+  function text() {
+    var f = new FormData(form), g = function (k) { return String(f.get(k) || "").trim(); };
+    return "What I need: " + g("kind") + "\n\nWhat is going wrong today:\n" + g("problem") + "\n\nWho will use it: " + (g("users") || "not decided") + "\nWhen: " + g("when") + (g("who") ? "\n\n" + g("who") : "");
   }
-
-  var items = document.querySelectorAll(".reveal");
-  if (!("IntersectionObserver" in window)) { items.forEach(function (el) { el.classList.add("in"); }); return; }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-  }, { rootMargin: "0px 0px -40px 0px" });
-  items.forEach(function (el) { io.observe(el); });
+  function valid() {
+    var ok = problem.value.trim().length >= 10;
+    err.textContent = ok ? "" : "Write at least one sentence about the problem, so I can answer usefully.";
+    problem.setAttribute("aria-invalid", String(!ok)); if (!ok) problem.focus(); return ok;
+  }
+  problem.addEventListener("input", function () { if (err.textContent) valid(); });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault(); if (!valid()) return;
+    out.value = text(); result.hidden = false; out.focus(); status.textContent = "";
+  });
+  $("#copy-brief").addEventListener("click", function () {
+    navigator.clipboard.writeText(out.value).then(function () { status.textContent = "Copied. Paste it into an e-mail to me."; },
+      function () { out.select(); status.textContent = "Your browser blocked copying. The text is selected: press Ctrl+C or Cmd+C."; });
+  });
 })();

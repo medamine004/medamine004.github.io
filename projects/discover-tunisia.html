@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,61 +14,49 @@
 <meta property="og:image" content="https://medamine004.github.io/assets/img/dt-01_home_release.png">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0b45b8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
-<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?mxzalx5p">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
-  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav class="main" id="nav" aria-label="Main">
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#skills">Skills</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 32V15a12 12 0 0 1 24 0v17z"/><g><circle cx="16" cy="9" r="1.8"/><circle cx="10.4" cy="12" r="1.8"/><circle cx="21.6" cy="12" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="23" cy="18.5" r="1.8"/><circle cx="9" cy="25" r="1.8"/><circle cx="23" cy="25" r="1.8"/></g></svg>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <nav class="main" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#method">Method</a><a href="../hire.html">Hire me</a></nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg></button>
 </div></header>
-<main id="main" class="cs"><div class="wrap">
-  <div class="cs-hero">
-    <a class="back" href="../index.html#work">← All projects</a>
-    <span class="status s-done">Working app · university team project</span>
-    <h1>Discover Tunisia</h1>
-    <p class="lead">Offline Android tourism guide: 25 destinations, search, favourites, trip planner and maps</p>
-    <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">OpenStreetMap</span><span class="tag">Local storage</span></div>
-    
-  </div>
-  <dl class="meta">
-    <div><dt>Status</dt><dd>Working app · university team project</dd></div>
-    <div><dt>Role</dt><dd>Team of four · I was team leader</dd></div>
-    <div><dt>Code</dt><dd>Private team repository.</dd></div>
-  </dl>
-  <h2>The problem</h2><p>Visitors to Tunisia need a simple guide that works without a reliable connection: what to see in each region, how to find it, and how to plan a route.</p>
-  <h2>The solution</h2><p>A Flutter Android app with a catalogue of 25 sites across 16 governorates and four categories, accent-insensitive search with filters, favourites and ordered trips saved on the phone, and an in-app OpenStreetMap view. Everything except map tiles works offline.</p>
-  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">lib/
+<main id="main" class="cs">
+<section class="phead"><div class="wrap"><h1>Discover Tunisia</h1><p class="lead">Offline Android tourism guide: 25 destinations, search, favourites, trip planner and maps.</p><p class="status s-done">Working app · university team project</p>
+</div></section>
+<div class="wrap">
+  
+  <div class="pair"><section><h2>The problem</h2><p>Visitors to Tunisia need a simple guide that works without a reliable connection: what to see in each region, how to find it, and how to plan a route.</p></section><section><h2>The solution</h2><p>A Flutter Android app with a catalogue of 25 sites across 16 governorates and four categories, accent-insensitive search with filters, favourites and ordered trips saved on the phone, and an in-app OpenStreetMap view. Everything except map tiles works offline.</p></section></div>
+  <section><h2>Main features</h2><ul class="ticks"><li>25 destinations with licensed photos and source credits</li><li>Search that ignores case and accents; filters by governorate and category</li><li>Favourites and trips saved locally; trips reordered by drag or arrows</li><li>Map view and hand-off to Google Maps or any map app</li></ul></section>
+  <section><h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/dt-01_home_release.webp" alt="Home" width="1080" height="2400" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="../assets/img/dt-02_explore_release.webp" alt="Explore and filters" width="1080" height="2400" loading="lazy"><figcaption>Explore and filters</figcaption></figure><figure><img src="../assets/img/dt-05_trip_after_restart.webp" alt="Trip planner" width="1080" height="2400" loading="lazy"><figcaption>Trip planner</figcaption></figure><figure><img src="../assets/img/dt-07_map_release.webp" alt="Map" width="1080" height="2400" loading="lazy"><figcaption>Map</figcaption></figure></div><p class="cap">From the running product, with demo data.</p></section>
+  <section><h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram, scrolls sideways on small screens">lib/
 ├─ app/ + core/        app shell, routing, theme, shared widgets
 ├─ features/tourism    catalogue and details
 ├─ features/search     search and filters
 ├─ features/favorites  favourites (local storage)
 ├─ features/map        OpenStreetMap view, &quot;open in Maps&quot;
-└─ features/itinerary  trips: create, rename, reorder</pre>
-  <h2>Main features</h2><ul><li>25 destinations with licensed photos and source credits</li><li>Search that ignores case and accents; filters by governorate and category</li><li>Favourites and trips saved locally; trips reordered by drag or arrows</li><li>Map view and hand-off to Google Maps or any map app</li></ul>
-  <h2>Evidence and current status</h2>
-  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>53 unit and widget tests, plus an on-device integration journey (project test report)</td></tr><tr><th scope="row">Release</th><td>Release APK built and checked on an Android emulator</td></tr><tr><th scope="row">Not yet done</th><td>Human code review by each member and testing on a physical phone, as the project's own contribution record states</td></tr></tbody></table>
-  <h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/dt-01_home_release.webp" alt="Home" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="../assets/img/dt-02_explore_release.webp" alt="Explore and filters" loading="lazy"><figcaption>Explore and filters</figcaption></figure><figure><img src="../assets/img/dt-05_trip_after_restart.webp" alt="Trip planner" loading="lazy"><figcaption>Trip planner</figcaption></figure><figure><img src="../assets/img/dt-07_map_release.webp" alt="Map" loading="lazy"><figcaption>Map</figcaption></figure></div>
-       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
-  <h2>My contribution</h2><div class="callout">Team leader (member 1 of 4): foundation, architecture, integration and release. The repository's contribution record states that the code, tests and documentation were generated by an AI coding assistant, with members assigned to review their own areas. The other members' responsibilities are credited in the project's team page.</div>
-  <h2>What comes next</h2><ul><li>Complete each member's human review</li><li>Test on physical phones</li><li>Localise into Arabic and French</li></ul>
-  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20Discover%20Tunisia">Ask me about this project</a></p>
-</div></main>
-
+└─ features/itinerary  trips: create, rename, reorder</pre></section>
+  
+  <section><h2>Evidence and status</h2><table class="t "><tbody><tr><th scope="row">Automated tests</th><td>53 unit and widget tests, plus an on-device integration journey (project test report)</td></tr><tr><th scope="row">Release</th><td>Release APK built and checked on an Android emulator</td></tr><tr class="not"><th scope="row">Not yet done</th><td>Human code review by each member and testing on a physical phone, as the project's own contribution record states</td></tr><tr><th scope="row">Code</th><td>Private team repository.</td></tr></tbody></table></section>
+  <div class="pair"><section><h2>My part</h2><p><b>Team of four · I was team leader.</b></p><p>Team leader (member 1 of 4): foundation, architecture, integration and release. The repository's contribution record states that the code, tests and documentation were generated by an AI coding assistant, with members assigned to review their own areas. The other members' responsibilities are credited in the project's team page.</p><ul class="tags" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>OpenStreetMap</li><li>Local storage</li></ul></section><section><h2>What comes next</h2><ul><li>Complete each member's human review</li><li>Test on physical phones</li><li>Localise into Arabic and French</li></ul></section></div>
+  <p class="nextp">Next project: <a href="campus-booking.html">Campus Booking</a></p>
+</div>
+<section class="band"><div class="wrap"><div><h2>Need something like this?</h2><p>Write a few lines about it. I reply with questions first.</p></div><p class="row"><a class="btn sun" href="../hire.html#brief">Write a project brief</a><a class="btn line" href="mailto:aminelapa2021@gmail.com">Email me</a></p></div></section>
+</main>
 <footer><div class="wrap">
-  <span>© 2026 Med Amine Labaoui · Tunisia</span>
-  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+  <p><b>Med Amine Labaoui</b><br>Full-stack developer, Tunisia</p>
+  <p><a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a><br><a href="https://github.com/medamine004">github.com/medamine004</a></p>
+  <p><a href="../services.html">Services</a><br><a href="../hire.html">Hire me</a><br><a href="../assets/Med-Amine-Labaoui-CV.pdf" download>CV (PDF)</a></p>
+  <p class="small">This site was built with an AI coding assistant under my direction. Demo data in every product is fictional.</p>
 </div></footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?mxzalx5p" defer></script>
 </body></html>

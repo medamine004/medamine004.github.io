@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,57 +14,44 @@
 <meta property="og:image" content="https://medamine004.github.io/assets/img/cf-dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
 
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0b45b8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/style.css">
-<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?mxzalx5p">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
-  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-  <nav class="main" id="nav" aria-label="Main">
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#skills">Skills</a>
-    <a href="../index.html#about">About</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 32V15a12 12 0 0 1 24 0v17z"/><g><circle cx="16" cy="9" r="1.8"/><circle cx="10.4" cy="12" r="1.8"/><circle cx="21.6" cy="12" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="23" cy="18.5" r="1.8"/><circle cx="9" cy="25" r="1.8"/><circle cx="23" cy="25" r="1.8"/></g></svg>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <nav class="main" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#method">Method</a><a href="../hire.html">Hire me</a></nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg></button>
 </div></header>
-<main id="main" class="cs"><div class="wrap">
-  <div class="cs-hero">
-    <a class="back" href="../index.html#work">← All projects</a>
-    <span class="status s-live">Live demo with fictional data · not used by a real clinic</span>
-    <h1>ClinicFlow</h1>
-    <p class="lead">Clinic management: online booking, staff schedule, private clinical notes, billing and an audit log</p>
-    <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">SQLite</span><span class="tag">zod</span><span class="tag">Playwright</span></div>
-    <p class="cs-links"><a class="btn primary" href="https://medamine004.github.io/clinicflow/">Open the live demo</a> <a class="btn" href="https://github.com/medamine004/clinicflow">Source on GitHub</a></p>
-  </div>
-  <dl class="meta">
-    <div><dt>Status</dt><dd>Live demo with fictional data · not used by a real clinic</dd></div>
-    <div><dt>Role</dt><dd>Solo · built with AI coding agents</dd></div>
-    <div><dt>Code</dt><dd><a href="https://github.com/medamine004/clinicflow">github.com/medamine004/clinicflow</a> · Public repository (MIT licence).</dd></div>
-  </dl>
-  <h2>The problem</h2><p>Small practices take bookings by phone, double-book practitioners, lose track of unpaid visits and cannot show who opened a patient's record.</p>
-  <h2>The solution</h2><p>Patients book a free time online and can cancel with a code. Staff get a day planner per practitioner, patient records, invoices numbered without gaps, reminders and reports. Clinical notes are only ever returned to practitioners, and every change or record opening is written to an append-only audit log.</p>
-  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">React app ─┬─ demo: the same ClinicService in the browser
-           └─ REST API (node:http) ─► ClinicService (roles, validation, audit)
-                                       └─ SQLite with versioned migrations</pre>
-  <h2>Main features</h2><ul><li>Online booking that respects working hours, notice period and existing bookings</li><li>Schedule per practitioner; completed and no-show recorded once a visit has started</li><li>Clinical notes visible to practitioners only, enforced by the server</li><li>Invoices from completed visits, one per visit, enforced by a unique database index</li><li>Reports with table views; administrator, reception and practitioner roles</li></ul>
-  <h2>Evidence and current status</h2>
-  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>87 Vitest tests, including 8 simultaneous requests for one slot where exactly one succeeds; 13 Playwright tests on desktop and phone</td></tr><tr><th scope="row">Accessibility</th><td>axe-core WCAG 2.1 AA check of every staff page in light and dark</td></tr><tr><th scope="row">Not done</th><td>No SMS or e-mail provider (reminders are marked not sent); no online payments; not certified for health-data rules</td></tr></tbody></table>
-  <h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/cf-schedule.png" alt="Day schedule per practitioner" loading="lazy"><figcaption>Day schedule per practitioner</figcaption></figure><figure><img src="../assets/img/cf-patient-record.png" alt="Patient record" loading="lazy"><figcaption>Patient record</figcaption></figure><figure><img src="../assets/img/cf-billing.png" alt="Invoices" loading="lazy"><figcaption>Invoices</figcaption></figure></div>
-       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
-  <h2>My contribution</h2><div class="callout">Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</div>
-  <h2>What comes next</h2><ul><li>Connect an SMS provider for reminders</li><li>Hosting with encryption, backups and a compliance review</li></ul>
-  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20ClinicFlow">Ask me about this project</a></p>
-</div></main>
-
+<main id="main" class="cs">
+<section class="phead"><div class="wrap"><h1>ClinicFlow</h1><p class="lead">Clinic management: online booking, staff schedule, private clinical notes, billing and an audit log.</p><p class="status s-live">Live demo with fictional data · not used by a real clinic</p>
+<p class="row"><a class="btn sun" href="https://medamine004.github.io/clinicflow/">Open the live demo</a><a class="btn line" href="https://github.com/medamine004/clinicflow">Code on GitHub</a></p></div></section>
+<div class="wrap">
+  <div class="lift"><div class="video"><video controls muted playsinline preload="none" poster="../assets/img/cf-dashboard.webp" aria-label="ClinicFlow walkthrough, 44 seconds, captions on screen, no sound"><source src="../assets/video/clinicflow.mp4" type="video/mp4"></video></div><p class="cap">44-second walkthrough recorded in the live demo. Captions are on screen; there is no sound.</p></div>
+  <div class="pair"><section><h2>The problem</h2><p>Small practices take bookings by phone, double-book practitioners, lose track of unpaid visits and cannot show who opened a patient's record.</p></section><section><h2>The solution</h2><p>Patients book a free time online and can cancel with a code. Staff get a day planner per practitioner, patient records, invoices numbered without gaps, reminders and reports. Clinical notes are only ever returned to practitioners, and every change or record opening is written to an append-only audit log.</p></section></div>
+  <section><h2>Main features</h2><ul class="ticks"><li>Online booking that respects working hours, notice period and existing bookings</li><li>Schedule per practitioner; completed and no-show recorded once a visit has started</li><li>Clinical notes visible to practitioners only, enforced by the server</li><li>Invoices from completed visits, one per visit, enforced by a unique database index</li><li>Reports with table views; administrator, reception and practitioner roles</li></ul></section>
+  <section><h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/cf-schedule.webp" alt="Day schedule per practitioner" width="1280" height="800" loading="lazy"><figcaption>Day schedule per practitioner</figcaption></figure><figure><img src="../assets/img/cf-patient-record.webp" alt="Patient record" width="1280" height="800" loading="lazy"><figcaption>Patient record</figcaption></figure><figure><img src="../assets/img/cf-billing.webp" alt="Invoices" width="1280" height="800" loading="lazy"><figcaption>Invoices</figcaption></figure></div><p class="cap">From the running product, with demo data.</p></section>
+  <section><h2>Architecture</h2><div class="layers"><div class="layer"><h3>Browser</h3><div class="nodes"><div><b>Public booking</b><span>Service, time, details, cancellation code</span></div><div><b>Staff app</b><span>Schedule, patients, billing, reports, audit</span></div></div></div><p class="link">REST with a bearer token</p><div class="layer"><h3>Node.js server</h3><div class="nodes"><div><b>Router</b><span>Sign-in, rate limits, error mapping</span></div><div><b>ClinicService</b><span>Roles, validation, transactions, audit</span></div><div><b>Domain rules</b><span>Slots, invoice numbers, reminders: pure functions</span></div></div></div><p class="link">BEGIN IMMEDIATE transactions</p><div class="layer"><h3>Data</h3><div class="nodes"><div><b>SQLite</b><span>Versioned migrations; triggers keep the audit table append-only</span></div></div></div></div></section>
+  <section><h2>Data model</h2><table class="t "><tbody><tr><th scope="row">appointments</th><td>Times per practitioner; re-read inside the booking transaction</td></tr><tr><th scope="row">patients and notes</th><td>Notes live in their own table with their own permission</td></tr><tr><th scope="row">invoices</th><td>Gap-free numbers per year; a unique index allows one live invoice per visit</td></tr><tr><th scope="row">audit</th><td>UPDATE and DELETE rejected by database triggers</td></tr></tbody></table></section>
+  <section><h2>API</h2><table class="t "><tbody><tr><th scope="row">Public</th><td><code>GET /api/slots</code><code>POST /api/appointments</code><code>POST /api/appointments/:id/cancel</code></td></tr><tr><th scope="row">Schedule</th><td><code>GET /api/v2/schedule</code><code>POST /api/v2/appointments</code><code>POST /api/v2/appointments/:id/reschedule</code></td></tr><tr><th scope="row">Patients</th><td><code>GET, POST /api/v2/patients</code><code>POST /api/v2/patients/:id/notes</code></td></tr><tr><th scope="row">Billing</th><td><code>GET, POST /api/v2/invoices</code><code>POST /api/v2/invoices/:id/pay</code><code>POST /api/v2/invoices/:id/void</code></td></tr></tbody></table><p><a href="https://github.com/medamine004/clinicflow#rest-api">Full endpoint list</a></p></section>
+  <section><h2>Evidence and status</h2><table class="t "><tbody><tr><th scope="row">Automated tests</th><td>87 Vitest tests, including 8 simultaneous requests for one slot where exactly one succeeds; 13 Playwright tests on desktop and phone</td></tr><tr><th scope="row">Accessibility</th><td>axe-core WCAG 2.1 AA check of every staff page in light and dark</td></tr><tr class="not"><th scope="row">Not done</th><td>No SMS or e-mail provider (reminders are marked not sent); no online payments; not certified for health-data rules</td></tr><tr><th scope="row">Code</th><td><a href="https://github.com/medamine004/clinicflow">github.com/medamine004/clinicflow</a>. Public repository (MIT licence).</td></tr></tbody></table></section>
+  <div class="pair"><section><h2>My part</h2><p>Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</p><ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Node.js</li><li>SQLite</li><li>zod</li><li>Playwright</li></ul></section><section><h2>What comes next</h2><ul><li>Connect an SMS provider for reminders</li><li>Hosting with encryption, backups and a compliance review</li></ul></section></div>
+  <p class="nextp">Next project: <a href="stockpilot.html">StockPilot</a></p>
+</div>
+<section class="band"><div class="wrap"><div><h2>Need something like this?</h2><p>Write a few lines about it. I reply with questions first.</p></div><p class="row"><a class="btn sun" href="../hire.html#brief">Write a project brief</a><a class="btn line" href="mailto:aminelapa2021@gmail.com">Email me</a></p></div></section>
+</main>
 <footer><div class="wrap">
-  <span>© 2026 Med Amine Labaoui · Tunisia</span>
-  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+  <p><b>Med Amine Labaoui</b><br>Full-stack developer, Tunisia</p>
+  <p><a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a><br><a href="https://github.com/medamine004">github.com/medamine004</a></p>
+  <p><a href="../services.html">Services</a><br><a href="../hire.html">Hire me</a><br><a href="../assets/Med-Amine-Labaoui-CV.pdf" download>CV (PDF)</a></p>
+  <p class="small">This site was built with an AI coding assistant under my direction. Demo data in every product is fictional.</p>
 </div></footer>
-<script src="../assets/main.js" defer></script>
+<script src="../assets/main.js?mxzalx5p" defer></script>
 </body></html>

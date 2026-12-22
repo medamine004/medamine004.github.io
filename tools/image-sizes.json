@@ -1,0 +1,158 @@
+{
+ "arp-dashboard.webp": [
+  1280,
+  800
+ ],
+ "arp-hours-ar.webp": [
+  1280,
+  720
+ ],
+ "arp-hours.webp": [
+  1280,
+  720
+ ],
+ "arp-mobile-ar.webp": [
+  375,
+  812
+ ],
+ "arp-services.webp": [
+  1280,
+  720
+ ],
+ "cb-03_student_home.webp": [
+  720,
+  1600
+ ],
+ "cb-07_calendar.webp": [
+  720,
+  1600
+ ],
+ "cb-09_booking_confirmed.webp": [
+  720,
+  1600
+ ],
+ "cb-15_manual_search_3_slots.webp": [
+  720,
+  1600
+ ],
+ "cb-19_responsable_dashboard.webp": [
+  720,
+  1600
+ ],
+ "cf-billing.webp": [
+  1280,
+  800
+ ],
+ "cf-dashboard.webp": [
+  1280,
+  800
+ ],
+ "cf-patient-record.webp": [
+  1280,
+  800
+ ],
+ "cf-schedule.webp": [
+  1280,
+  800
+ ],
+ "dt-01_home_release.webp": [
+  1080,
+  2400
+ ],
+ "dt-02_explore_release.webp": [
+  1080,
+  2400
+ ],
+ "dt-05_trip_after_restart.webp": [
+  1080,
+  2400
+ ],
+ "dt-07_map_release.webp": [
+  1080,
+  2400
+ ],
+ "loyalty-card.webp": [
+  390,
+  1080
+ ],
+ "loyalty-home-ar.webp": [
+  390,
+  844
+ ],
+ "loyalty-home.webp": [
+  390,
+  844
+ ],
+ "loyalty-wallet.webp": [
+  390,
+  844
+ ],
+ "menu-nextra.webp": [
+  1280,
+  585
+ ],
+ "pai-ai-usage.webp": [
+  1440,
+  900
+ ],
+ "pai-dashboard.webp": [
+  1440,
+  900
+ ],
+ "pai-deal.webp": [
+  1440,
+  900
+ ],
+ "pai-pipeline.webp": [
+  1440,
+  900
+ ],
+ "pai-reports.webp": [
+  1440,
+  900
+ ],
+ "rw-booking-ar.webp": [
+  1280,
+  800
+ ],
+ "rw-calendar.webp": [
+  1280,
+  800
+ ],
+ "rw-housekeeping-dark.webp": [
+  1280,
+  800
+ ],
+ "rw-reports.webp": [
+  1280,
+  800
+ ],
+ "rw-reservation.webp": [
+  1280,
+  800
+ ],
+ "rw-today.webp": [
+  1280,
+  800
+ ],
+ "sp-dashboard.webp": [
+  1280,
+  800
+ ],
+ "sp-product-forecast.webp": [
+  1280,
+  800
+ ],
+ "sp-reorder.webp": [
+  1280,
+  800
+ ],
+ "sp-sync-lab.webp": [
+  1280,
+  800
+ ],
+ "zafaf-envelope.webp": [
+  1280,
+  585
+ ]
+}

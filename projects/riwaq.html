@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riwaq · Case study · Med Amine Labaoui</title>
+<meta name="description" content="Hotel management for small hotels: direct booking, room calendar, front desk, housekeeping, invoices and reports">
+<meta property="og:title" content="Riwaq · Case study · Med Amine Labaoui">
+<meta property="og:description" content="Hotel management for small hotels: direct booking, room calendar, front desk, housekeeping, invoices and reports">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/riwaq.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/riwaq.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/rw-calendar.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="theme-color" content="#0b45b8">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?mxzalx5p">
+<script>try{var t=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 32V15a12 12 0 0 1 24 0v17z"/><g><circle cx="16" cy="9" r="1.8"/><circle cx="10.4" cy="12" r="1.8"/><circle cx="21.6" cy="12" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="23" cy="18.5" r="1.8"/><circle cx="9" cy="25" r="1.8"/><circle cx="23" cy="25" r="1.8"/></g></svg>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <nav class="main" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../services.html">Services</a><a href="../index.html#method">Method</a><a href="../hire.html">Hire me</a></nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path class="half" d="M10 3.5a6.5 6.5 0 0 1 0 13z"/></svg></button>
+</div></header>
+<main id="main" class="cs">
+<section class="phead"><div class="wrap"><h1>Riwaq</h1><p class="lead">Hotel management for small hotels: direct booking, room calendar, front desk, housekeeping, invoices and reports.</p><p class="status s-live">Live demo with fictional data · not used by a real hotel</p>
+<p class="row"><a class="btn sun" href="https://medamine004.github.io/riwaq/">Open the live demo</a><a class="btn line" href="https://github.com/medamine004/riwaq">Code on GitHub</a></p></div></section>
+<div class="wrap">
+  <div class="lift"><div class="video"><video controls muted playsinline preload="none" poster="../assets/img/rw-calendar.webp" aria-label="Riwaq walkthrough, 50 seconds, captions on screen, no sound"><source src="../assets/video/riwaq.mp4" type="video/mp4"></video></div><p class="cap">50-second walkthrough recorded in the live demo. Captions are on screen; there is no sound.</p></div>
+  <div class="pair"><section><h2>The problem</h2><p>Small hotels often run rooms from a spreadsheet or a paper planner. Two people sell the same room, reception does not know which rooms are clean, and a guest who wants to book directly has to write and wait.</p></section><section><h2>The solution</h2><p>One system for the whole stay. Guests see free rooms and book online. The front desk moves stays on a calendar, takes payments and issues invoices. Housekeeping sees which rooms to clean first, without guest names or prices. PostgreSQL enforces the rules that matter: no overlapping stays, no edits to issued invoices, and no hotel reading another hotel's rows.</p></section></div>
+  <section><h2>Main features</h2><ul class="ticks"><li>Direct booking page in English, French and Arabic, including right to left</li><li>Two-week room calendar: drag a stay to another room, or use the dialog on a phone or keyboard</li><li>Arrivals, departures and balances; check-in only into a clean room</li><li>Prices per night, minimum stays and closed nights</li><li>Guest accounts, refunds and invoices numbered without gaps</li><li>Occupancy, average rate, RevPAR and booking sources</li><li>Manager, front desk and housekeeping roles, with an audit log</li></ul></section>
+  <section><h2>Screenshots</h2><div class="gallery"><figure><img src="../assets/img/rw-booking-ar.webp" alt="Booking page in Arabic" width="1280" height="800" loading="lazy"><figcaption>Booking page in Arabic</figcaption></figure><figure><img src="../assets/img/rw-today.webp" alt="Today: arrivals, departures and rooms" width="1280" height="800" loading="lazy"><figcaption>Today: arrivals, departures and rooms</figcaption></figure><figure><img src="../assets/img/rw-reservation.webp" alt="Reservation and guest account" width="1280" height="800" loading="lazy"><figcaption>Reservation and guest account</figcaption></figure><figure><img src="../assets/img/rw-housekeeping-dark.webp" alt="Housekeeping (dark theme)" width="1280" height="800" loading="lazy"><figcaption>Housekeeping (dark theme)</figcaption></figure><figure><img src="../assets/img/rw-reports.webp" alt="Reports" width="1280" height="800" loading="lazy"><figcaption>Reports</figcaption></figure></div><p class="cap">From the running product, with demo data.</p></section>
+  <section><h2>Architecture</h2><div class="layers"><div class="layer"><h3>Browser</h3><div class="nodes"><div><b>Guest booking</b><span>Three languages, live availability, cancellation code</span></div><div><b>Hotel app</b><span>Calendar, front desk, housekeeping, rates, reports</span></div><div><b>Demo host</b><span>The same core on PostgreSQL compiled to WebAssembly</span></div></div></div><p class="link">REST with a bearer token</p><div class="layer"><h3>Node.js server</h3><div class="nodes"><div><b>HTTP layer</b><span>Sign-in, body limits, rate limits, CORS allow-list</span></div><div><b>Shared core</b><span>Services, permissions, validation, route table</span></div></div></div><p class="link">One transaction per request, with the hotel id set in the database session</p><div class="layer"><h3>Data</h3><div class="nodes"><div><b>PostgreSQL</b><span>Exclusion constraint, row-level security, append-only triggers</span></div></div></div><div class="layer"><h3>Outside services</h3><div class="nodes"><div><b>OpenAI API</b><span>Reply drafts, only when the server has a key</span></div></div></div></div></section>
+  <section><h2>Data model</h2><table class="t "><tbody><tr><th scope="row">reservations</th><td>Room and stay dates; an exclusion constraint makes overlapping stays impossible</td></tr><tr><th scope="row">reservation_nights</th><td>The price agreed for each night, kept when rates change later</td></tr><tr><th scope="row">folio_lines</th><td>Charges, payments and refunds; append-only, so a mistake is corrected with a new line</td></tr><tr><th scope="row">invoices</th><td>Gap-free numbers; triggers refuse any change</td></tr><tr><th scope="row">Tenant rule</th><td>A row-level security policy on each hotel's tables limits every query to one hotel</td></tr></tbody></table></section>
+  <section><h2>API</h2><p>The OpenAPI 3.1 document is generated from the route table, and CI fails if the committed copy is out of date.</p><p><a href="https://github.com/medamine004/riwaq/blob/main/docs/openapi.json">OpenAPI document</a></p></section>
+  <section><h2>Evidence and status</h2><table class="t "><tbody><tr><th scope="row">Automated tests</th><td>38 Vitest tests, 4 of them on a real PostgreSQL server; 90% line coverage without those four; 9 Playwright tests on desktop and phone</td></tr><tr><th scope="row">Accessibility</th><td>axe-core WCAG 2.1 AA check of the pages in light and dark</td></tr><tr><th scope="row">CI</th><td>Lint, types, tests, dependency audit, OpenAPI drift check, browser tests and a Docker Compose smoke test on every push</td></tr><tr class="not"><th scope="row">Not done</th><td>No link to Booking.com or Expedia; no card payments or e-mail; French and Arabic texts not checked by a translator; no independent security review</td></tr><tr><th scope="row">Code</th><td><a href="https://github.com/medamine004/riwaq">github.com/medamine004/riwaq</a>. Public repository (MIT licence).</td></tr></tbody></table></section>
+  <div class="pair"><section><h2>My part</h2><p>Product owner and technical lead. I set the requirements, made the product and architecture decisions, and supervised testing and review. The code was written by an AI coding assistant (Claude) under my direction, and the repository says so.</p><ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>OpenAPI</li><li>Docker</li><li>Playwright</li></ul></section><section><h2>What comes next</h2><ul><li>Connect one booking channel</li><li>Card payments through a provider</li><li>A pilot with a small guesthouse</li></ul></section></div>
+  <p class="nextp">Next project: <a href="pipeline-ai.html">Pipeline AI</a></p>
+</div>
+<section class="band"><div class="wrap"><div><h2>Need something like this?</h2><p>Write a few lines about it. I reply with questions first.</p></div><p class="row"><a class="btn sun" href="../hire.html#brief">Write a project brief</a><a class="btn line" href="mailto:aminelapa2021@gmail.com">Email me</a></p></div></section>
+</main>
+<footer><div class="wrap">
+  <p><b>Med Amine Labaoui</b><br>Full-stack developer, Tunisia</p>
+  <p><a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a><br><a href="https://github.com/medamine004">github.com/medamine004</a></p>
+  <p><a href="../services.html">Services</a><br><a href="../hire.html">Hire me</a><br><a href="../assets/Med-Amine-Labaoui-CV.pdf" download>CV (PDF)</a></p>
+  <p class="small">This site was built with an AI coding assistant under my direction. Demo data in every product is fictional.</p>
+</div></footer>
+<script src="../assets/main.js?mxzalx5p" defer></script>
+</body></html>
