@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discover Tunisia · Case study · Med Amine Labaoui</title>
+<meta name="description" content="Offline Android tourism guide: 25 destinations, search, favourites, trip planner and maps">
+<meta property="og:title" content="Discover Tunisia · Case study · Med Amine Labaoui">
+<meta property="og:description" content="Offline Android tourism guide: 25 destinations, search, favourites, trip planner and maps">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="main" id="nav" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+</div></header>
+<main id="main" class="cs"><div class="wrap">
+  <div class="cs-hero">
+    <a class="back" href="../index.html#work">← All projects</a>
+    <span class="status s-done">Working app · university team project</span>
+    <h1>Discover Tunisia</h1>
+    <p class="lead">Offline Android tourism guide: 25 destinations, search, favourites, trip planner and maps</p>
+    <div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">OpenStreetMap</span><span class="tag">Local storage</span></div>
+  </div>
+  <dl class="meta">
+    <div><dt>Status</dt><dd>Working app · university team project</dd></div>
+    <div><dt>Role</dt><dd>Team of four · I was team leader</dd></div>
+    <div><dt>Code</dt><dd>Private team repository.</dd></div>
+  </dl>
+  <h2>The problem</h2><p>Visitors to Tunisia need a simple guide that works without a reliable connection: what to see in each region, how to find it, and how to plan a route.</p>
+  <h2>The solution</h2><p>A Flutter Android app with a catalogue of 25 sites across 16 governorates and four categories, accent-insensitive search with filters, favourites and ordered trips saved on the phone, and an in-app OpenStreetMap view. Everything except map tiles works offline.</p>
+  <h2>Architecture</h2><pre class="arch">lib/
+├─ app/ + core/        app shell, routing, theme, shared widgets
+├─ features/tourism    catalogue and details
+├─ features/search     search and filters
+├─ features/favorites  favourites (local storage)
+├─ features/map        OpenStreetMap view, &quot;open in Maps&quot;
+└─ features/itinerary  trips: create, rename, reorder</pre>
+  <h2>Main features</h2><ul><li>25 destinations with licensed photos and source credits</li><li>Search that ignores case and accents; filters by governorate and category</li><li>Favourites and trips saved locally; trips reordered by drag or arrows</li><li>Map view and hand-off to Google Maps or any map app</li></ul>
+  <h2>Evidence and current status</h2>
+  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>53 unit and widget tests, plus an on-device integration journey (project test report)</td></tr><tr><th scope="row">Release</th><td>Release APK built and checked on an Android emulator</td></tr><tr><th scope="row">Not yet done</th><td>Human code review by each member and testing on a physical phone, as the project's own contribution record states</td></tr></tbody></table>
+  <h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/dt-01_home_release.png" alt="Home" loading="lazy"><figcaption>Home</figcaption></figure><figure><img src="../assets/img/dt-02_explore_release.png" alt="Explore and filters" loading="lazy"><figcaption>Explore and filters</figcaption></figure><figure><img src="../assets/img/dt-05_trip_after_restart.png" alt="Trip planner" loading="lazy"><figcaption>Trip planner</figcaption></figure><figure><img src="../assets/img/dt-07_map_release.png" alt="Map" loading="lazy"><figcaption>Map</figcaption></figure></div>
+       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
+  <h2>My contribution</h2><div class="callout">Team leader (member 1 of 4): foundation, architecture, integration and release. The repository's contribution record states that the code, tests and documentation were generated by an AI coding assistant, with members assigned to review their own areas. The other members' responsibilities are credited in the project's team page.</div>
+  <h2>What comes next</h2><ul><li>Complete each member's human review</li><li>Test on physical phones</li><li>Localise into Arabic and French</li></ul>
+  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20Discover%20Tunisia">Ask me about this project</a></p>
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 Med Amine Labaoui · Tunisia</span>
+  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+</div></footer>
+<script src="../assets/main.js" defer></script>
+</body></html>

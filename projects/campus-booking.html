@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Booking · Case study · Med Amine Labaoui</title>
+<meta name="description" content="Room, lab and sports-field booking for a university campus, with an AI booking assistant">
+<meta property="og:title" content="Campus Booking · Case study · Med Amine Labaoui">
+<meta property="og:description" content="Room, lab and sports-field booking for a university campus, with an AI booking assistant">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>document.documentElement.classList.remove('no-js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: light)').matches)document.documentElement.dataset.theme='light'}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="main" id="nav" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#skills">Skills</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+  <button class="icon-btn theme-btn" aria-label="Switch light or dark theme">◐</button>
+</div></header>
+<main id="main" class="cs"><div class="wrap">
+  <div class="cs-hero">
+    <a class="back" href="../index.html#work">← All projects</a>
+    <span class="status s-done">Works on emulators · production Firebase not configured yet</span>
+    <h1>Campus Booking</h1>
+    <p class="lead">Room, lab and sports-field booking for a university campus, with an AI booking assistant</p>
+    <div class="tags"><span class="tag">Flutter</span><span class="tag">Firebase Auth</span><span class="tag">Firestore</span><span class="tag">Firebase AI Logic</span><span class="tag">App Check</span></div>
+  </div>
+  <dl class="meta">
+    <div><dt>Status</dt><dd>Works on emulators · production Firebase not configured yet</dd></div>
+    <div><dt>Role</dt><dd>University mini-project (ISAE Gafsa)</dd></div>
+    <div><dt>Code</dt><dd>Repository in a university organisation (private).</dd></div>
+  </dl>
+  <h2>The problem</h2><p>Students book rooms, labs and sports fields informally, which leads to double bookings, no-shows and no visibility for the staff who manage them.</p>
+  <h2>The solution</h2><p>A Flutter app where students book one or two consecutive slots inside a Firestore transaction, with a weekly quota, cancellation rules and QR check-in within 15 minutes. Unconfirmed bookings are released. Staff get a dashboard of today's bookings and occupancy. An AI assistant turns a sentence such as &quot;a room for 20 people tomorrow afternoon&quot; into up to three valid proposals.</p>
+  <h2>Architecture</h2><pre class="arch">Flutter app (students + staff roles)
+   ├─ Firebase Auth (role fixed to &quot;student&quot; at sign-up; staff role set by an admin)
+   ├─ Firestore: resources, bookings, quotas (security rules + transactions)
+   └─ Firebase AI Logic + App Check: AI suggestions validated against real availability</pre>
+  <h2>Main features</h2><ul><li>Book one or two slots; a taken slot is refused even under simultaneous requests</li><li>Weekly 4-hour quota that a modified client cannot bypass</li><li>QR check-in window; automatic release of no-shows</li><li>AI booking assistant with validation and at most three proposals</li><li>Staff dashboard with today's bookings and occupancy</li></ul>
+  <h2>Evidence and current status</h2>
+  <table class="t"><tbody><tr><th scope="row">Automated tests</th><td>45 Flutter unit and widget tests, 27 Firestore security-rule and transaction tests, 8 on-device integration tests (Android emulator)</td></tr><tr><th scope="row">Not yet done</th><td>Production Firebase configuration: the deployed rules are outdated and AI Logic and App Check are disabled, as the test report states</td></tr></tbody></table>
+  <h2>Screenshots</h2><div class="gallery phones"><figure><img src="../assets/img/cb-03_student_home.png" alt="Student home" loading="lazy"><figcaption>Student home</figcaption></figure><figure><img src="../assets/img/cb-07_calendar.png" alt="Calendar" loading="lazy"><figcaption>Calendar</figcaption></figure><figure><img src="../assets/img/cb-15_manual_search_3_slots.png" alt="Search results" loading="lazy"><figcaption>Search results</figcaption></figure><figure><img src="../assets/img/cb-19_responsable_dashboard.png" alt="Staff dashboard" loading="lazy"><figcaption>Staff dashboard</figcaption></figure></div>
+       <p class="note">Screenshots from the project's own test runs, with demo data.</p>
+  <h2>My contribution</h2><div class="callout">Built with AI-assisted development: I started from the course brief and existing code, directed the audit and the implementation, and approved the results. The documented tests were run on an Android emulator and a real phone.</div>
+  <h2>What comes next</h2><ul><li>Deploy the current security rules and enable App Check</li><li>Turn on AI Logic in the production project</li></ul>
+  <p style="margin:48px 0 72px"><a class="btn primary" href="mailto:aminelapa2021@gmail.com?subject=About%20Campus%20Booking">Ask me about this project</a></p>
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2026 Med Amine Labaoui · Tunisia</span>
+  <span><a href="https://github.com/medamine004">GitHub</a> · <a href="mailto:aminelapa2021@gmail.com">aminelapa2021@gmail.com</a></span>
+</div></footer>
+<script src="../assets/main.js" defer></script>
+</body></html>
