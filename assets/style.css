@@ -137,3 +137,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .card-links{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
 .card-links a{text-decoration:underline;text-underline-offset:2px}
 .cs-links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+/* Release audit fixes: WCAG AA contrast, links in text, long values, focusable diagrams */
+:root{--faint:#8a93a8}
+[data-theme="light"]{--faint:#5d6679;--accent-2:#08655a;--ok:#11653d;--warn:#8f5400}
+.btn.primary{color:#0b0d12}
+[data-theme="light"] .btn.primary{color:#fff}
+.meta dd{overflow-wrap:anywhere}
+.meta dd a,.cs p a:not(.btn),.cs li a:not(.btn){text-decoration:underline;text-underline-offset:2px}
+pre.arch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}

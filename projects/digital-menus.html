@@ -8,6 +8,12 @@
 <meta property="og:title" content="Digital Menus for Cafés and Restaurants · Case study · Med Amine Labaoui">
 <meta property="og:description" content="QR menus with photos and categories, plus a Firebase dashboard to edit them">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/digital-menus.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/digital-menus.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/menu-nextra.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +49,7 @@
   </dl>
   <h2>The problem</h2><p>Cafés reprint paper menus whenever a price changes, and customers cannot see photos of the dishes.</p>
   <h2>The solution</h2><p>Fast static menu sites opened from a QR code on the table, organised by category with photos, and an admin dashboard backed by Firebase so the owner can update items and prices. A sales page (&quot;Nextra&quot;) presents the product in Tunisian Arabic, French and English.</p>
-  <h2>Architecture</h2><pre class="arch">QR code on table ─► menu site (static HTML/CSS/JS on GitHub Pages)
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">QR code on table ─► menu site (static HTML/CSS/JS on GitHub Pages)
                           ▲
 Owner ─► menu dashboard (JavaScript + Firebase) ─► Firestore data</pre>
   <h2>Main features</h2><ul><li>Category navigation and photo menu that loads quickly on phones</li><li>Dashboard for editing items and prices (Firebase)</li><li>WhatsApp, maps and social links for each venue</li></ul>

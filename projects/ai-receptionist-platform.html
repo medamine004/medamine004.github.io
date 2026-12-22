@@ -8,6 +8,12 @@
 <meta property="og:title" content="AI Receptionist Platform · Case study · Med Amine Labaoui">
 <meta property="og:description" content="SaaS where an AI receptionist answers customers for salons and clinics in Arabic, French and English">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/ai-receptionist-platform.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/ai-receptionist-platform.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/arp-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +49,7 @@
   </dl>
   <h2>The problem</h2><p>Salons, clinics and studios lose bookings when nobody answers messages after hours. A generic chatbot is risky: it can invent prices, services or opening hours and give customers wrong information.</p>
   <h2>The solution</h2><p>A multi-tenant platform where each business enters its own services, team, hours and knowledge. An AI receptionist answers customers using only that data, verifies every claim against it before replying, and hands over to a human when needed. Channels such as WhatsApp are adapters; the core never depends on one channel.</p>
-  <h2>Architecture</h2><pre class="arch">Browser (React 19, Vite, Tailwind, i18n ar/fr/en)
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">Browser (React 19, Vite, Tailwind, i18n ar/fr/en)
         │  one origin via Caddy
         ▼
 API (PHP 8.4, Slim 4, PHP-DI) ── MySQL 8.4 (tenant-scoped tables)

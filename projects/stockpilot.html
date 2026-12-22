@@ -8,6 +8,12 @@
 <meta property="og:title" content="StockPilot · Case study · Med Amine Labaoui">
 <meta property="og:description" content="Offline-first inventory for a warehouse and shops, with sync that cannot oversell">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/stockpilot.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/stockpilot.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/sp-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +49,7 @@
   </dl>
   <h2>The problem</h2><p>Shops lose their connection, and two tills selling the same last units offline leave the stock figures wrong once they reconnect.</p>
   <h2>The solution</h2><p>Every device keeps a full copy of the data and queues its changes while offline. When it reconnects, the server re-checks each change: enough stock, no newer edit, correct order status. Refused changes are shown with the reason and every device ends with the server's figures. Reorder suggestions come from a statistical forecast that shows its working.</p>
-  <h2>Architecture</h2><pre class="arch">Each device: React UI ─► replica (local copy + outbox)
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">Each device: React UI ─► replica (local copy + outbox)
         │ push queued operations / pull changes since cursor
         ▼
 Node HTTP API (auth, roles) ─► SyncEngine (one transaction per operation,

@@ -8,6 +8,12 @@
 <meta property="og:title" content="Pipeline AI · Case study · Med Amine Labaoui">
 <meta property="og:description" content="Multi-tenant sales CRM with forecasting, automation and AI features that run on the server">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/pipeline-ai.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/pipeline-ai.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/pai-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +49,7 @@
   </dl>
   <h2>The problem</h2><p>Small B2B sales teams keep deals in spreadsheets, so nobody can say what will close this quarter, follow-ups are forgotten, and AI tools get pasted customer data with no record of what was sent or what it cost.</p>
   <h2>The solution</h2><p>A CRM where companies, contacts, leads and deals live in one place, with custom pipelines, explainable lead scores, a quarterly forecast against quota, e-mail sequences and follow-up rules. AI (a deal coach, e-mail drafts and an assistant) is called only from the server, inside a monthly budget, and every call is metered. Each company's data is isolated from every other's.</p>
-  <h2>Architecture</h2><pre class="arch">React app ─┬─ demo build: the same core running in the browser (local storage)
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">React app ─┬─ demo build: the same core running in the browser (local storage)
            └─ server build: REST + bearer token
                        │
 Node.js server ─► HTTP layer (limits, CORS, CSP) ─► shared core (src/core)

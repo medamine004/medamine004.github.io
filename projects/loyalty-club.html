@@ -8,6 +8,12 @@
 <meta property="og:title" content="Loyalty Club · Case study · Med Amine Labaoui">
 <meta property="og:description" content="Multi-tenant loyalty and customer-engagement platform for cafés and local businesses">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/loyalty-club.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/loyalty-club.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/loyalty-home.png">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +49,7 @@
   </dl>
   <h2>The problem</h2><p>Small cafés and shops in Tunisia rely on paper stamp cards or nothing at all. They have no simple way to reward regular customers, see who comes back, or send them an offer, and customers do not want one app per shop.</p>
   <h2>The solution</h2><p>One customer app (Flutter and an installable web app) holds a card for every business the customer joins by scanning a QR code at the counter. Each business gets its own dashboard for staff, rewards, campaigns and statistics. One backend serves every business with strict tenant isolation.</p>
-  <h2>Architecture</h2><pre class="arch">Customer app (Flutter, Android)  ─┐
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">Customer app (Flutter, Android)  ─┐
 Customer web app (PWA, TypeScript) ├─► Callable API ─► Firebase Cloud Functions (TypeScript)
 Business dashboard (React + TS)   ─┘        │            or a Cloudflare Worker (same code)
 QR landing page (Vite)                       ▼

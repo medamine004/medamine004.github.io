@@ -8,6 +8,11 @@
 <meta property="og:title" content="Madar: Science Revision Site · Case study · Med Amine Labaoui">
 <meta property="og:description" content="Physics, chemistry and biology revision for Tunisian secondary students, with an AI tutor">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/madar-revision.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/madar-revision.html">
+
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +22,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +48,7 @@
   </dl>
   <h2>The problem</h2><p>Students preparing for exams need revision material that follows the official programme, in the language they study in, with help when they are stuck.</p>
   <h2>The solution</h2><p>A React site with lessons in French, a button that explains each section in Arabic, interactive diagrams, and an AI assistant. A small Node server relays questions to the Claude API so the API key never reaches the browser.</p>
-  <h2>Architecture</h2><pre class="arch">React + Vite site ─► /api/chat ─► Node.js relay (holds the API key) ─► Claude API</pre>
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">React + Vite site ─► /api/chat ─► Node.js relay (holds the API key) ─► Claude API</pre>
   <h2>Main features</h2><ul><li>Course content per subject and chapter, French with Arabic explanations</li><li>AI assistant through a server-side relay</li><li>Interactive diagrams</li></ul>
   <h2>Evidence and current status</h2>
   <table class="t"><tbody><tr><th scope="row">Not documented yet</th><td>No automated tests; the GitHub Pages build is not published yet</td></tr></tbody></table>

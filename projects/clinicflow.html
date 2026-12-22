@@ -8,6 +8,12 @@
 <meta property="og:title" content="ClinicFlow · Case study · Med Amine Labaoui">
 <meta property="og:description" content="Clinic management: online booking, staff schedule, private clinical notes, billing and an audit log">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Med Amine Labaoui">
+<link rel="canonical" href="https://medamine004.github.io/projects/clinicflow.html">
+<meta property="og:url" content="https://medamine004.github.io/projects/clinicflow.html">
+<meta property="og:image" content="https://medamine004.github.io/assets/img/cf-dashboard.png">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="theme-color" content="#0b0d12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
@@ -17,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="brand" href="../index.html" aria-label="Home"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
+  <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">MA</span>Med Amine Labaoui</a>
   <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   <nav class="main" id="nav" aria-label="Main">
     <a href="../index.html#work">Work</a>
@@ -43,7 +49,7 @@
   </dl>
   <h2>The problem</h2><p>Small practices take bookings by phone, double-book practitioners, lose track of unpaid visits and cannot show who opened a patient's record.</p>
   <h2>The solution</h2><p>Patients book a free time online and can cancel with a code. Staff get a day planner per practitioner, patient records, invoices numbered without gaps, reminders and reports. Clinical notes are only ever returned to practitioners, and every change or record opening is written to an append-only audit log.</p>
-  <h2>Architecture</h2><pre class="arch">React app ─┬─ demo: the same ClinicService in the browser
+  <h2>Architecture</h2><pre class="arch" tabindex="0" role="region" aria-label="Architecture diagram (scrolls sideways on small screens)">React app ─┬─ demo: the same ClinicService in the browser
            └─ REST API (node:http) ─► ClinicService (roles, validation, audit)
                                        └─ SQLite with versioned migrations</pre>
   <h2>Main features</h2><ul><li>Online booking that respects working hours, notice period and existing bookings</li><li>Schedule per practitioner; completed and no-show recorded once a visit has started</li><li>Clinical notes visible to practitioners only, enforced by the server</li><li>Invoices from completed visits, one per visit, enforced by a unique database index</li><li>Reports with table views; administrator, reception and practitioner roles</li></ul>
